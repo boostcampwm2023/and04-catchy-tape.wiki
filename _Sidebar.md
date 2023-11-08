@@ -9,6 +9,6 @@
 # 🏃 스프린트
 <details>
 <summary> 1주차 </summary>
-데일리 스크럼
+* 데일리 스크럼
 </details>
 
