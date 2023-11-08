@@ -12,6 +12,7 @@
 <details>
 <summary> 1주차 </summary>
 <div markdown="1">
-- [그라운드 룰](https://github.com/boostcampwm2023/and04-catchy-tape/wiki/%08Ground-Rule)
+test
+</div>
 </details>
 
