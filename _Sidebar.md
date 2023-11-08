@@ -12,7 +12,7 @@
 <details>
 <summary> 1주차 </summary>
 <div markdown="1">
-test
+- [오도독 노션](https://round-caution-9fd.notion.site/6cc8df3be0ba44619267b23a3dd7ab6b?pvs=4)
 </div>
 </details>
 
