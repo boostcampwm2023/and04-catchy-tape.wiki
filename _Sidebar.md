@@ -5,3 +5,9 @@
 
 # ✒️ 기록
 - [회고]()
+
+# 🏃 스프린트
+<details>
+<summary> 1주차 데일리스크럼 </summary>
+</details>
+
