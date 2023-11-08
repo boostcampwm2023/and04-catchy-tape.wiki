@@ -8,6 +8,7 @@
 
 # 🏃 스프린트
 <details>
-<summary> 1주차 데일리스크럼 </summary>
+<summary> 1주차 </summary>
+데일리 스크럼
 </details>
 
