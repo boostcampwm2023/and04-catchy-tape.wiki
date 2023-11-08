@@ -12,7 +12,7 @@
 <details>
 <summary> 1주차 </summary>
 <div markdown="1">
-<a href="http://www.naver.com">Go NAVER</a>
+<a href="http://www.naver.com">데일리 스크럼</a>
 </div>
 </details>
 
