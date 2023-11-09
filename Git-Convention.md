@@ -17,6 +17,10 @@ ex ) feat : 어쩌고저쩌고기능
 - main (release)
 - develop (default) ← 여기에 PR
 - feature/~
+  feature 부터는 android, server 나눠서 관리해요.
+  ex) 
+  - android/feature/signin [에픽]
+  - server/hotfix/~
 - hotfix
 
 ### Review
