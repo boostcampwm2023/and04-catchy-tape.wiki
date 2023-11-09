@@ -1,5 +1,4 @@
-<details>
-<summary>프로젝트 생성시 고려한 내용</summary>
+# 프로젝트 생성시 고려한 내용
 
 ## Min sdk 26
 min sdk version 은 앱이 실행될 수 있는 최소 api 레벨입니다.
@@ -43,7 +42,5 @@ This offers a better editing experience than the Groovy DSL (build.gradle) with 
 [참고1](https://developer.android.com/build/migrate-to-kotlin-dsl)
 [참고2](https://docs.gradle.org/current/userguide/kotlin_dsl.html)
 [참고3](https://www.charlezz.com/?p=45140)
-
-</details>
 
 
