@@ -26,7 +26,6 @@ The Android Gradle Plugin version 8.x requires JDK 17.
 ```
 Android Gradle 플러그인 버전 8.x에는 JDK 17이 필요합니다.  
 [참고](https://developer.android.com/build/jdks)
-# 프로젝트 생성시 고려한 내용
 
 ## Gradle : Groovy vs KTS
 **groovy가 아닌 KTS(Kotlin script)을 선택한 이유**
