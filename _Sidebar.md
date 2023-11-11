@@ -5,7 +5,7 @@
 - [그라운드 룰](https://github.com/boostcampwm2023/and04-catchy-tape/wiki/%08Ground-Rule)
 - [Git Convention](https://github.com/boostcampwm2023/and04-catchy-tape/wiki/Git-Convention)
 
-# ✒️ 기록
+# ✒️ 회고
 - [팀 회고 1주차](https://github.com/boostcampwm2023/and04-catchy-tape/wiki/%ED%8C%80-%ED%9A%8C%EA%B3%A0-1%EC%A3%BC%EC%B0%A8)
 
 # 🤖 Android 기록
