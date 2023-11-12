@@ -1,9 +1,11 @@
 # 🍗 Team. 오도독
 - [오도독 노션](https://round-caution-9fd.notion.site/6cc8df3be0ba44619267b23a3dd7ab6b?pvs=4)
 
-# ⏳ 그라운드 룰
+# ⏳ 협업
 - [그라운드 룰](https://github.com/boostcampwm2023/and04-catchy-tape/wiki/%08Ground-Rule)
 - [Git Convention](https://github.com/boostcampwm2023/and04-catchy-tape/wiki/Git-Convention)
+- [일정 관리](https://github.com/orgs/boostcampwm2023/projects/39)
+- [디자인](https://www.figma.com/file/qiDAL22naZwrdWmt3lnEJu/catchy-tape?type=design&node-id=0%3A1&mode=design&t=bX0akEZL3FrqYaJE-1)
 
 # ✒️ 회고
 - [팀 회고 1주차](https://github.com/boostcampwm2023/and04-catchy-tape/wiki/%ED%8C%80-%ED%9A%8C%EA%B3%A0-1%EC%A3%BC%EC%B0%A8)
