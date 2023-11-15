@@ -1,5 +1,4 @@
 
-  
 <p align="center">
 <img width="220" src="https://github.com/boostcampwm2023/and04-catchy-tape/assets/62279741/155828a9-a9b3-4cdf-acc5-95efed03e2bf"/>
 </p>
@@ -8,19 +7,12 @@
 </p>
 
 <div align="center">
-
-### **📼 너의 목소리가 들려 🎶**
-
-음원 스트리밍 서비스에서   
-아티스트들이 자유롭게 자작곡/커버곡을 공유할 수 없고,  
-팬들을 위한 무료곡을 공유할 수 없는 **문제점**이 있어요.
-
-_**누구든지 쉽고 빠르게 노래를 공유할 수 있는**_  
-_**숨겨진 아티스트를 발굴하고 신선한 노래를 들을 수 있는**_  
-`Catchy Tape` 로 오세요 ~ 📼 📼
+    
+누구든지 쉽고 빠르게 노래를 공유할 수 있는,   
+숨겨진 아티스트를 발굴하고 신선한 노래를 들을 수 있는  
+**Catchy Tape** 로 오세요 ~ 📼 📼 
 
 [![Hits](https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=https%3A%2F%2Fgithub.com%2Fboostcampwm2023%2Fand04-catchy-tape&count_bg=%23BB2649&title_bg=%23555555&icon=&icon_color=%23BB2649&title=hits&edge_flat=false)](https://hits.seeyoufarm.com)
-
 </div>
 
 <div align="center">
