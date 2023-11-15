@@ -1,7 +1,7 @@
 
-
+  
 <p align="center">
-<img width="220" src="https://github.com/boostcampwm2023/and04-catchy-tape/assets/62279741/15bd1aac-7c82-4347-87ad-6ad007c5552e"/>
+<img width="220" src="https://github.com/boostcampwm2023/and04-catchy-tape/assets/62279741/155828a9-a9b3-4cdf-acc5-95efed03e2bf"/>
 </p>
 <p align="center">
 <img width="150" src="https://github.com/boostcampwm2023/and04-catchy-tape/assets/62279741/e388f2de-61e0-475f-afd9-16357322b639"/>
