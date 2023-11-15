@@ -12,6 +12,7 @@
 
 # 🤖 Android 기록
 - [프로젝트 생성](https://github.com/boostcampwm2023/and04-catchy-tape/wiki/Android#%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%83%9D%EC%84%B1%EC%8B%9C-%EA%B3%A0%EB%A0%A4%ED%95%9C-%EB%82%B4%EC%9A%A9)
+- [프로젝트 구조](https://tral-lalala.tistory.com/126)
 - [PR에 대한 단위 테스트 자동화](https://algosketch.tistory.com/178)
 
 # 🏃 스프린트
