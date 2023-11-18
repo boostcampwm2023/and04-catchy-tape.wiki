@@ -16,6 +16,7 @@
 - [프로젝트 구조](https://tral-lalala.tistory.com/126)
 - [PR에 대한 단위 테스트 자동화](https://algosketch.tistory.com/178)
 - [역/직렬화 라이브러리 비교](https://github.com/boostcampwm2023/and04-catchy-tape/wiki/%EC%97%AD-%EC%A7%81%EB%A0%AC%ED%99%94-%EB%9D%BC%EC%9D%B4%EB%B8%8C%EB%9F%AC%EB%A6%AC-%EB%B9%84%EA%B5%90)
+- [APK Release 자동화](https://tral-lalala.tistory.com/127)
 
 # 🏃 스프린트
 - [데일리 스크럼 1주차](https://github.com/boostcampwm2023/and04-catchy-tape/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-1-%EC%A3%BC%EC%B0%A8)
