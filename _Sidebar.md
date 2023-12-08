@@ -12,6 +12,7 @@
 - [팀 회고 2주차](https://github.com/boostcampwm2023/and04-catchy-tape/wiki/%ED%8C%80-%ED%9A%8C%EA%B3%A0-2%EC%A3%BC%EC%B0%A8)
 - [팀 회고 3주차](https://github.com/boostcampwm2023/and04-catchy-tape/wiki/%ED%8C%80-%ED%9A%8C%EA%B3%A0-3%EC%A3%BC%EC%B0%A8)
 - [팀 회고 4주차](https://github.com/boostcampwm2023/and04-catchy-tape/wiki/%ED%8C%80-%ED%9A%8C%EA%B3%A0-4%EC%A3%BC%EC%B0%A8)
+- [팀 회고 5주차](https://github.com/boostcampwm2023/and04-catchy-tape/wiki/%ED%8C%80-%ED%9A%8C%EA%B3%A0-5%EC%A3%BC%EC%B0%A8)
 
 # 🤖 Android 기록
 - [프로젝트 생성](https://github.com/boostcampwm2023/and04-catchy-tape/wiki/Android#%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%83%9D%EC%84%B1%EC%8B%9C-%EA%B3%A0%EB%A0%A4%ED%95%9C-%EB%82%B4%EC%9A%A9)
