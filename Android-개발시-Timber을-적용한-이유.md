@@ -4,7 +4,7 @@
 - [세팅](#세팅)
 - [Custom logging with timber](#custom-logging-with-timber)
 - [장점](#장점)
-- [참고 사항](#참고 사항)
+- [참고 사항](#참고-사항)
 - [Reference](#reference)
 ---
 
