@@ -1,3 +1,6 @@
+- 작성자 : [2taezeat](https://github.com/2taezeat)
+- 작성일자 : 23.12.10(일)
+
 **Android 개발시 Timber을 적용한 이유**
 
 - [개요](#개요)
