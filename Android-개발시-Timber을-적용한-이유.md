@@ -127,7 +127,7 @@ class ReleaseTree : @NotNull Timber.Tree() {
 
 - **주기적으로 업데이트 되는 open-source**
     - 2021.08.13 에 5.0.1 버전이 release 되었다.
-    - 다른 logging 라이브러리(ex.logger)에 비해 비교적 최근 까지 업데이트 된다.
+    - 다른 logging 라이브러리(ex.`logger`)에 비해 비교적 최근 까지 업데이트 된다.
 
 # 참고 사항
 
