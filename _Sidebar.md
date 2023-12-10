@@ -22,7 +22,7 @@
 - [Github Release 자동화](https://tral-lalala.tistory.com/127)
 - [Firebase App 배포 자동화](https://tral-lalala.tistory.com/128)
 - [플러그인을 이용하여 공통 설정 없애기](https://algosketch.tistory.com/179)
-- [Timber 라이브러리를 사용한 이유]https://github.com/boostcampwm2023/and04-catchy-tape/wiki/Android-%EA%B0%9C%EB%B0%9C%EC%8B%9C-Timber%EC%9D%84-%EC%A0%81%EC%9A%A9%ED%95%9C-%EC%9D%B4%EC%9C%A0
+- [Timber 라이브러리를 사용한 이유](https://github.com/boostcampwm2023/and04-catchy-tape/wiki/Android-%EA%B0%9C%EB%B0%9C%EC%8B%9C-Timber%EC%9D%84-%EC%A0%81%EC%9A%A9%ED%95%9C-%EC%9D%B4%EC%9C%A0)
 
 # 🏃 스프린트
 - [데일리 스크럼 1주차](https://github.com/boostcampwm2023/and04-catchy-tape/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-1-%EC%A3%BC%EC%B0%A8)
