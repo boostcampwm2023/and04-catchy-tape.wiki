@@ -1,15 +1,4 @@
 ---
-layout: post
-title: "Android 개발시 Timber을 적용한 이유"
-date: 2023-11-02 01:54:46+0900
-author: 2taezeat
-toc: true
-categories:
-
-- blog
-- Android
-
----
 **Android 개발시 Timber을 적용한 이유**
 <!--more-->
 ---
