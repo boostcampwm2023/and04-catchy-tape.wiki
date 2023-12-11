@@ -12,8 +12,7 @@
 [![Hits](https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=https%3A%2F%2Fgithub.com%2Fboostcampwm2023%2Fand04-catchy-tape&count_bg=%23BB2649&title_bg=%23555555&icon=&icon_color=%23BB2649&title=hits&edge_flat=false)](https://hits.seeyoufarm.com)
 </div>
 
-<div align="center">
-    <a href="https://github.com/boostcampwm2023/and04-catchy-tape/wiki" target="_blank">🍗오도독 Wiki</a> &nbsp 
+<div align="center"> 
     <a href="https://github.com/orgs/boostcampwm2023/projects/39" target="_blank">🗓 프로젝트 일정 관리</a> 
 </div>
 
