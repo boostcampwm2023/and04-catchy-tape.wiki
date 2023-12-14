@@ -26,6 +26,16 @@
 - [네트워크 예외 처리](https://github.com/boostcampwm2023/and04-catchy-tape/wiki/%EB%84%A4%ED%8A%B8%EC%9B%8C%ED%81%AC-%EC%98%88%EC%99%B8-%EC%B2%98%EB%A6%AC)
 
 # 😎 Server 기록
+- [스트리밍 프로토콜](https://github.com/boostcampwm2023/and04-catchy-tape/wiki/%EC%8A%A4%ED%8A%B8%EB%A6%AC%EB%B0%8D-%ED%94%84%EB%A1%9C%ED%86%A0%EC%BD%9C)
+- [POST, PUT, PATCH 차이](https://github.com/boostcampwm2023/and04-catchy-tape/wiki/POST,-PUT,-PATCH-%EC%B0%A8%EC%9D%B4)
+- [Nest 선정 이유](https://github.com/boostcampwm2023/and04-catchy-tape/wiki/Nest%EB%A5%BC-%EC%82%AC%EC%9A%A9%ED%95%B4%EC%95%BC-%ED%95%98%EB%8A%94-%EC%9D%B4%EC%9C%A0)
+- [NCP Server 수동 배포](https://github.com/boostcampwm2023/and04-catchy-tape/wiki/NCP-Server-%EC%88%98%EB%8F%99-%EB%B0%B0%ED%8F%AC)
+- [VPC 환경 구성하기](https://github.com/boostcampwm2023/and04-catchy-tape/wiki/VPC-%ED%99%98%EA%B2%BD-%EA%B5%AC%EC%84%B1%ED%95%98%EA%B8%B0)
+- [Cloud Functions로 음악 인코딩하기(성공편)](https://github.com/boostcampwm2023/and04-catchy-tape/wiki/Cloud-Functions%EB%A1%9C-%EC%9D%8C%EC%95%85-%EC%9D%B8%EC%BD%94%EB%94%A9%ED%95%98%EA%B8%B0(%EC%84%B1%EA%B3%B5%ED%8E%B8))
+- [인코딩 속도 30% 개선에 성공한 이야기](https://github.com/boostcampwm2023/and04-catchy-tape/wiki/%EC%9D%B8%EC%BD%94%EB%94%A9-%EC%86%8D%EB%8F%84-30%25-%EA%B0%9C%EC%84%A0%EC%97%90-%EC%84%B1%EA%B3%B5%ED%95%9C-%EC%9D%B4%EC%95%BC%EA%B8%B0)
+- [갑자기 테이블 하나 추가, DB 인덱싱](https://github.com/boostcampwm2023/and04-catchy-tape/wiki/%EA%B0%91%EC%9E%90%EA%B8%B0-%ED%85%8C%EC%9D%B4%EB%B8%94-%ED%95%98%EB%82%98-%EC%B6%94%EA%B0%80,-DB-%EC%9D%B8%EB%8D%B1%EC%8B%B1)
+- [부하 테스트 일대](https://github.com/boostcampwm2023/and04-catchy-tape/wiki/%EB%B6%80%ED%95%98-%ED%85%8C%EC%8A%A4%ED%8A%B8-%EC%9D%BC%EB%8C%80)
+
 
 # 🏃 스프린트
 - [데일리 스크럼 1주차](https://github.com/boostcampwm2023/and04-catchy-tape/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-1-%EC%A3%BC%EC%B0%A8)
