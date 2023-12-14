@@ -24,6 +24,7 @@
 - [플러그인을 이용하여 공통 설정 없애기](https://algosketch.tistory.com/179)
 - [Timber 라이브러리를 사용한 이유](https://github.com/boostcampwm2023/and04-catchy-tape/wiki/Timber%EC%9D%84-%EC%A0%81%EC%9A%A9%ED%95%9C-%EC%9D%B4%EC%9C%A0)
 - [네트워크 예외 처리](https://github.com/boostcampwm2023/and04-catchy-tape/wiki/%EB%84%A4%ED%8A%B8%EC%9B%8C%ED%81%AC-%EC%98%88%EC%99%B8-%EC%B2%98%EB%A6%AC)
+- [Kotest 도입기](https://github.com/boostcampwm2023/and04-catchy-tape/wiki/Kotest-%EB%8F%84%EC%9E%85%EA%B8%B0)
 
 # 😎 Server 기록
 - [스트리밍 프로토콜](https://github.com/boostcampwm2023/and04-catchy-tape/wiki/%EC%8A%A4%ED%8A%B8%EB%A6%AC%EB%B0%8D-%ED%94%84%EB%A1%9C%ED%86%A0%EC%BD%9C)
